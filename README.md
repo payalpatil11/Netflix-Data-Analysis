@@ -8,7 +8,7 @@ The objective is to explore Netflix's content catalogue, identify trends, and pr
 
 ## 📊 Dashboard Preview
 
-![Netflix Power BI Dashboard](Netflix Overview.png)
+![Netflix Power BI Dashboard](<Netflix Overview.png>)
 
 *Netflix Data Analysis Dashboard created using Power BI.*
 
